@@ -1,0 +1,19 @@
+# External reference project — not part of this repo
+ai-doctor-agent-main/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python (for future hermes-agent work)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node (in case of tooling)
+node_modules/
